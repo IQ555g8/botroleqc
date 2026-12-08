@@ -1,0 +1,16 @@
+{
+  "name": "discord-verify-bot",
+  "version": "1.0.0",
+  "description": "Discord OAuth2 Role Verify & Member Pull Bot",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "node-fetch": "^3.3.2"
+  }
+}
